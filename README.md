@@ -1,5 +1,6 @@
 # AI LinkedIn Post Generator
- 
+**Live demo:** https://linkedin-post-generator-fxnfsfgrzuwek2ewe7qhqw.streamlit.app/
+
 An AI agent built with LangChain and Google Gemini that writes LinkedIn posts from a topic and a language. A router decides whether the topic is about technology and hands it to the matching writer.
  
 ## Features
